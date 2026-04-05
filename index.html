@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>CHEWY CARRY — Bag Boutique</title>
+  <link rel="stylesheet" href="MY BAGS.css" />
+  
+</head>
+<body>
+
+ 
+  <header class="header" id="header">
+    <div class="header__inner">
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="#" class="logo" onclick="showPage('shop')">MAISON<em>CARRY</em></a>
+      <nav class="nav" id="nav">
+        <a href="#" onclick="showPage('shop')">Shop</a>
+        <a href="#" onclick="showPage('shop')">Collections</a>
+        <a href="#" onclick="showPage('shop')">About</a>
+      </nav>
+      <button class="cart-btn" onclick="showPage('cart')">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+
+  <main id="shopPage" class="page active">
+
+    <section class="hero">
+      <div class="hero__text">
+        <p class="hero__sub">New Season Arrivals</p>
+        <h1 class="hero__title">Carry <em>Beauty</em><br>Everywhere</h1>
+        <a href="#products" class="btn-primary">Explore Collection</a>
+      </div>
+      <div class="hero__img-wrap">
+        <div class="hero__badge">My Collection</div>
+        <img src="zpl.jpeg" alt="Featured Bag" class="hero__img"/>
+      </div>
+    </section>
+
+    
+    <section class="products" id="products">
+      <div class="products__header">
+        <h2 class="section-title">Our Collection</h2>
+        <p class="section-sub">Handcrafted with intention</p>
+      </div>
+      <div class="products__grid">
+
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="mor.jpeg" alt="Tote Bag" class="card__img"/>
+            <div class="card__overlay">
+              <button class="add-to-cart" onclick="addToCart('Linen Tote Bag', 2850)">
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+            <span class="card__tag">Bestseller</span>
+          </div>
+          <div class="card__info">
+            <h3>Linen Tote Bag</h3>
+            <p>Natural woven linen with leather straps</p>
+            <span class="price">₱2,850</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="croc.jpeg" alt="Leather Satchel" class="card__img"/>
+            <div class="card__overlay">
+              <button class="add-to-cart" onclick="addToCart('Leather Satchel', 6400)">
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+            <span class="card__tag new">New</span>
+          </div>
+          <div class="card__info">
+            <h3>Leather Satchel</h3>
+            <p>Full-grain leather, brass hardware</p>
+            <span class="price">₱6,400</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="luch.jpeg" alt="Mini Crossbody" class="card__img"/>
+            <div class="card__overlay">
+              <button class="add-to-cart" onclick="addToCart('Mini Crossbody', 3200)">
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+          <div class="card__info">
+            <h3>Mini Crossbody</h3>
+            <p>Compact and versatile everyday bag</p>
+            <span class="price">₱3,200</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="ch.jpeg" alt="Canvas Weekender" class="card__img"/>
+            <div class="card__overlay">
+              <button class="add-to-cart" onclick="addToCart('Canvas Weekender', 4950)">
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+          </div>
+          <div class="card__info">
+            <h3>Canvas Weekender</h3>
+            <p>Waxed canvas with suede lining</p>
+            <span class="price">₱4,950</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="bop.jpeg" alt="Structured Tote" class="card__img"/>
+            <div class="card__overlay">
+              <button class="add-to-cart" onclick="addToCart('Structured Tote', 5750)">
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+            <span class="card__tag">Limited</span>
+          </div>
+          <div class="card__info">
+            <h3>Structured Tote</h3>
+            <p>Office-ready with laptop compartment</p>
+            <span class="price">₱5,750</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__img-wrap">
+            <img src="lux.jpeg" alt="Bucket Bag" class="card__img"/>
+            <div class="card__overlay">
+              <button class="add-to-cart" onclick="addToCart('Bucket Bag', 3800)">
+                <i class="fa-solid fa-plus"></i> Add to Cart
+              </button>
+            </div>
+            <span class="card__tag new">New</span>
+          </div>
+          <div class="card__info">
+            <h3>Bucket Bag</h3>
+            <p>Soft nappa leather, drawstring closure</p>
+            <span class="price">₱3,800</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="banner">
+      <div class="banner__inner">
+        <p class="banner__label">Free shipping on orders over ₱5,000</p>
+        <h2>Timeless Pieces,<br><em>Endless Style</em></h2>
+        <button class="btn-primary" onclick="showPage('shop')">Shop All Bags</button>
+      </div>
+    </section>
+
+  </main>
+
+  <main id="cartPage" class="page">
+    <div class="checkout-wrap">
+      <div class="cart-section">
+        <h2 class="page-title">Your Cart</h2>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-empty" id="cartEmpty">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <p>Your cart is empty.</p>
+          <button class="btn-primary" onclick="showPage('shop')">Continue Shopping</button>
+        </div>
+        <div class="cart-total" id="cartTotal" style="display:none;">
+          <div class="total-row">
+            <span>Subtotal</span>
+            <span id="subtotalVal">₱0</span>
+          </div>
+          <div class="total-row">
+            <span>Shipping</span>
+            <span>₱150</span>
+          </div>
+          <div class="total-row total-row--grand">
+            <span>Total</span>
+            <span id="grandTotal">₱0</span>
+          </div>
+          <button class="btn-primary full-width" onclick="showPage('checkout')">Proceed to Checkout</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+  <main id="checkoutPage" class="page">
+    <div class="checkout-wrap">
+      <div class="checkout-form-section">
+        <button class="back-btn" onclick="showPage('cart')"><i class="fa-solid fa-arrow-left"></i> Back to Cart</button>
+        <h2 class="page-title">Checkout</h2>
+
+        <div class="form-card">
+          <h3 class="form-section-title"><i class="fa-solid fa-user"></i> Personal Details</h3>
+          <div class="form-grid">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" placeholder="Maria"/>
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" placeholder="Santos"/>
+            </div>
+            <div class="form-group full">
+              <label>Email Address</label>
+              <input type="email" placeholder="maria@email.com"/>
+            </div>
+            <div class="form-group full">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+63 900 000 0000"/>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-section-title"><i class="fa-solid fa-location-dot"></i> Shipping Address</h3>
+          <div class="form-grid">
+            <div class="form-group full">
+              <label>Street Address</label>
+              <input type="text" placeholder="123 Rizal St."/>
+            </div>
+            <div class="form-group">
+              <label>City</label>
+              <input type="text" placeholder="Cebu City"/>
+            </div>
+            <div class="form-group">
+              <label>Province</label>
+              <input type="text" placeholder="Cebu"/>
+            </div>
+            <div class="form-group">
+              <label>ZIP Code</label>
+              <input type="text" placeholder="6000"/>
+            </div>
+            <div class="form-group">
+              <label>Country</label>
+              <select>
+                <option>Philippines</option>
+                <option>Singapore</option>
+                <option>Malaysia</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-section-title"><i class="fa-solid fa-credit-card"></i> Payment Method</h3>
+          <div class="payment-options">
+            <label class="payment-opt active">
+              <input type="radio" name="payment" checked/>
+              <i class="fa-solid fa-credit-card"></i> Credit / Debit Card
+            </label>
+            <label class="payment-opt">
+              <input type="radio" name="payment"/>
+              <i class="fa-brands fa-paypal"></i> PayPal
+            </label>
+            <label class="payment-opt">
+              <input type="radio" name="payment"/>
+              <i class="fa-solid fa-money-bill-wave"></i> Cash on Delivery
+            </label>
+          </div>
+          <div class="form-grid" style="margin-top:1.5rem;">
+            <div class="form-group full">
+              <label>Card Number</label>
+              <input type="text" placeholder="1234 5678 9012 3456" maxlength="19"/>
+            </div>
+            <div class="form-group">
+              <label>Expiry</label>
+              <input type="text" placeholder="MM / YY" maxlength="7"/>
+            </div>
+            <div class="form-group">
+              <label>CVV</label>
+              <input type="text" placeholder="•••" maxlength="3"/>
+            </div>
+          </div>
+        </div>
+
+        <div class="order-summary">
+          <h3 class="form-section-title">Order Summary</h3>
+          <div id="checkoutSummary" class="summary-items"></div>
+          <div class="total-row total-row--grand" style="margin-top:1rem;">
+            <span>Total</span>
+            <span id="checkoutTotal">₱0</span>
+          </div>
+        </div>
+
+        <button class="btn-primary full-width place-order" onclick="placeOrder()">
+          <i class="fa-solid fa-lock"></i> Place Order
+        </button>
+      </div>
+    </div>
+  </main>
+
+
+  <main id="successPage" class="page">
+    <div class="success-wrap">
+      <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+      <h2>Order Placed!</h2>
+      <p>Thank you for shopping with <strong>MAISON CARRY</strong>.<br>Your order is being prepared with love.</p>
+      <button class="btn-primary" onclick="showPage('shop')">Continue Shopping</button>
+    </div>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="logo">MAISON<em>CARRY</em></span>
+        <p>Crafted with care.<br>Worn with confidence.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Shop</h4>
+        <a href="#">New Arrivals</a>
+        <a href="#">Collections</a>
+        <a href="#">Sale</a>
+        <a href="#">Gift Cards</a>
+      </div>
+      <div class="footer__links">
+        <h4>Support</h4>
+        <a href="#">Shipping Info</a>
+        <a href="#">Returns</a>
+        <a href="#">Size Guide</a>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="footer__social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <p class="newsletter-label">Join our newsletter</p>
+        <div class="newsletter">
+          <input type="email" placeholder="your@email.com"/>
+          <button>Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 MAISON CARRY. All rights reserved.</p>
+      <div class="footer__legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  
+  <div class="toast" id="toast"></div>
+
+  </body>
+</html>
+    
